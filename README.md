@@ -51,40 +51,6 @@ Exploring practical Kubernetes security through workload visibility, risk analys
 ---
 
 
-## GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/shino-337">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=shino-337&show_icons=true&hide_border=true&theme=github_dark"
-      alt="Shino's GitHub Stats"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/shino-337">
-    View my contributions and activity on GitHub →
-  </a>
-</p>
-
-
-## Connect
-
-<p align="center">
-  <a href="https://github.com/shino-337">
-    <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/tuatnh">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:ulimateshi@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email" />
-  </a>
-</p>
-
 <div align="center">
 
 *Build. Break. Learn. Secure.*
